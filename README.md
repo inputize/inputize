@@ -53,4 +53,4 @@ injection. The game simply sees a controller, which it natively supports.
 ## Links
 - Website & buy: https://inputize.netlify.app
 - Manual: https://inputize.netlify.app/manual.html
-- Contact: [GitHub Issues](https://github.com/yourname/inputize/issues)
+- Contact: [GitHub Issues](https://github.com/inputize/inputize/issues)
